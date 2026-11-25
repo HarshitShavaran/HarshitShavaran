@@ -95,19 +95,6 @@ developer = {
 
 ---
 
-## 📈 GitHub & LeetCode Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshitShavaran&show_icons=true&theme=tokyonight" alt="Harshit's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshitShavaran&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HarshitShavaran&theme=tokyonight" alt="GitHub Streak" />
-  <img src="https://leetcard.jacoblin.cool/HarshitShavaran?theme=dark&font=Karma&ext=heatmap" alt="Harshit's LeetCode Stats" />
-</p>
-
----
 
 ## 🤝 Let's Connect
 
