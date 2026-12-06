@@ -100,6 +100,6 @@ developer = {
 
 Feel free to reach out for **hackathons, collaborative builds, data/AI projects, or internship opportunities**:
 
-- **LinkedIn:** [harshitshavaran09072007](https://www.linkedin.com/in/harshitshavaran09072007/)
+- **LinkedIn:** [harshitshavaran](https://www.linkedin.com/in/harshitshavaran09072007/)
 - **GitHub:** [HarshitShavaran](https://github.com/HarshitShavaran)
 - **LeetCode:** [HarshitShavaran](https://leetcode.com/u/HarshitShavaran/)
