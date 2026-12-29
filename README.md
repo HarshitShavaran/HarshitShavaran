@@ -1,10 +1,20 @@
 # Hi there! 👋 I'm Harshit Shavaran
 
-### BSc Applied AI & Data Science @ IIT Jodhpur | B.Tech CSE Student @ Alta School of Technology
+### BSc Applied AI & Data Science @ IIT Jodhpur | B.Tech CSE @ Alta School of Technology
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshitshavaran09072007/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshitShavaran)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/HarshitShavaran/)
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshitshavaran09072007/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/HarshitShavaran">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://leetcode.com/u/HarshitShavaran/">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  </a>
+</p>
+
+
 
 ---
 
